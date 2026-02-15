@@ -1314,6 +1314,9 @@ function updateLiveMeta(note){
   const iso=new Date().toISOString().slice(0,10);
   el.innerHTML=`${iso} &nbsp;·&nbsp; ${ROWS.length} positions${note?` &nbsp;·&nbsp; ${note}`:''}`;
 }
+
+// Process a payload into the active view
+function processPayload(payload, sheetName){
   const raw=parsePayloadToRaw(payload);
   RAW=raw;
   ROWS=buildRows(RAW);
